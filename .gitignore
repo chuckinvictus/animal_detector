@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+.venv/
+.env/
+
+# VSCode
+.vscode/
+
+# Outputs
+outputs/
+*.jpg
+*.png
+runs/
+
+# Model files
+*.pt
